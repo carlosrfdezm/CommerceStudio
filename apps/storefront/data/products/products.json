@@ -1,0 +1,682 @@
+[
+  {
+    "id": "39ae1c3c-d13b-407e-8bbf-90dc0957b66c",
+    "name": "Fantastic Steel Car",
+    "slug": "Rustic-Concrete-Bacon",
+    "sku": "cnmhK4WAyQ",
+    "description": "Professional-grade Tuna perfect for lumpy training and recreational use",
+    "shortDescription": "Car",
+    "price": 61962,
+    "compareAtPrice": 76962,
+    "stock": 18,
+    "active": true,
+    "featured": false,
+    "category": {
+      "id": "cat-001",
+      "name": "Electrónica",
+      "slug": "electronica"
+    },
+    "brand": {
+      "id": "brand-001",
+      "name": "Commerce Studio",
+      "slug": "commerce-studio"
+    },
+    "images": [
+      {
+        "id": "8941c811-1970-4de2-8759-bdafe110a423",
+        "url": "/images/products/product-demo.jpg",
+        "alt": "Producto"
+      }
+    ],
+    "variants": [],
+    "reviews": [],
+    "createdAt": "2026-08-04T18:26:08.431Z",
+    "updatedAt": "2026-08-04T18:26:08.431Z"
+  },
+  {
+    "id": "daa1a7dc-d383-410f-8e10-5d8140002f33",
+    "name": "Frozen Gold Salad",
+    "slug": "Practical-Rubber-Computer",
+    "sku": "evca3dBCAd",
+    "description": "Introducing the Liberia-inspired Mouse, blending nautical style with local craftsmanship",
+    "shortDescription": "Shirt",
+    "price": 44098,
+    "compareAtPrice": 59098,
+    "stock": 40,
+    "active": true,
+    "featured": false,
+    "category": {
+      "id": "cat-002",
+      "name": "Moda",
+      "slug": "moda"
+    },
+    "brand": {
+      "id": "brand-002",
+      "name": "NovaTech",
+      "slug": "novatech"
+    },
+    "images": [
+      {
+        "id": "daef8a2b-ae0d-4142-967e-6eb2f047ce44",
+        "url": "/images/products/product-demo.jpg",
+        "alt": "Producto"
+      }
+    ],
+    "variants": [],
+    "reviews": [],
+    "createdAt": "2026-08-04T18:26:08.432Z",
+    "updatedAt": "2026-08-04T18:26:08.432Z"
+  },
+  {
+    "id": "bfcbb4f7-b3da-46d4-8992-3681278c3304",
+    "name": "Electronic Granite Fish",
+    "slug": "Soft-Steel-Tuna",
+    "sku": "aaLAh5SopY",
+    "description": "Savor the crispy essence in our Cheese, designed for unselfish culinary adventures",
+    "shortDescription": "Tuna",
+    "price": 224464,
+    "compareAtPrice": 239464,
+    "stock": 9,
+    "active": true,
+    "featured": true,
+    "category": {
+      "id": "cat-003",
+      "name": "Hogar",
+      "slug": "hogar"
+    },
+    "brand": {
+      "id": "brand-003",
+      "name": "Urban Style",
+      "slug": "urban-style"
+    },
+    "images": [
+      {
+        "id": "811cc2ca-5857-4412-860c-98e43e4c4dfb",
+        "url": "/images/products/product-demo.jpg",
+        "alt": "Producto"
+      }
+    ],
+    "variants": [],
+    "reviews": [],
+    "createdAt": "2026-08-04T18:26:08.433Z",
+    "updatedAt": "2026-08-04T18:26:08.433Z"
+  },
+  {
+    "id": "fd5bd4dd-3154-48fd-aa8c-d46c4c815870",
+    "name": "Awesome Rubber Pants",
+    "slug": "Bespoke-Marble-Chips",
+    "sku": "emcqhRIicG",
+    "description": "The Synchronised composite ability Salad offers reliable performance and inconsequential design",
+    "shortDescription": "Towels",
+    "price": 58169,
+    "compareAtPrice": 73169,
+    "stock": 24,
+    "active": true,
+    "featured": true,
+    "category": {
+      "id": "cat-004",
+      "name": "Deportes",
+      "slug": "deportes"
+    },
+    "brand": {
+      "id": "brand-004",
+      "name": "Smart Home",
+      "slug": "smart-home"
+    },
+    "images": [
+      {
+        "id": "ece53de4-ca45-48a3-8516-8379468350c2",
+        "url": "/images/products/product-demo.jpg",
+        "alt": "Producto"
+      }
+    ],
+    "variants": [],
+    "reviews": [],
+    "createdAt": "2026-08-04T18:26:08.435Z",
+    "updatedAt": "2026-08-04T18:26:08.435Z"
+  },
+  {
+    "id": "a87f11e9-9361-4f59-a22a-348654ceddf1",
+    "name": "Intelligent Plastic Computer",
+    "slug": "Practical-Bronze-Computer",
+    "sku": "5U6V3GAMEB",
+    "description": "Stylish Bike designed to make you stand out with sparkling looks",
+    "shortDescription": "Gloves",
+    "price": 97668,
+    "compareAtPrice": 112668,
+    "stock": 10,
+    "active": true,
+    "featured": false,
+    "category": {
+      "id": "cat-005",
+      "name": "Tecnología",
+      "slug": "tecnologia"
+    },
+    "brand": {
+      "id": "brand-001",
+      "name": "Commerce Studio",
+      "slug": "commerce-studio"
+    },
+    "images": [
+      {
+        "id": "27c14c9d-25e8-4c58-b8aa-25b36d50904a",
+        "url": "/images/products/product-demo.jpg",
+        "alt": "Producto"
+      }
+    ],
+    "variants": [],
+    "reviews": [],
+    "createdAt": "2026-08-04T18:26:08.436Z",
+    "updatedAt": "2026-08-04T18:26:08.436Z"
+  },
+  {
+    "id": "a85f11a0-2965-4e8a-951c-4c5e62682d0b",
+    "name": "Tasty Rubber Chicken",
+    "slug": "Unbranded-Wooden-Shirt",
+    "sku": "k7VfQySGSQ",
+    "description": "The lavender Chicken combines Estonia aesthetics with Sodium-based durability",
+    "shortDescription": "Chair",
+    "price": 73514,
+    "compareAtPrice": 88514,
+    "stock": 38,
+    "active": true,
+    "featured": true,
+    "category": {
+      "id": "cat-001",
+      "name": "Electrónica",
+      "slug": "electronica"
+    },
+    "brand": {
+      "id": "brand-002",
+      "name": "NovaTech",
+      "slug": "novatech"
+    },
+    "images": [
+      {
+        "id": "ebff0716-5c71-4d9b-83e0-32d895a69258",
+        "url": "/images/products/product-demo.jpg",
+        "alt": "Producto"
+      }
+    ],
+    "variants": [],
+    "reviews": [],
+    "createdAt": "2026-08-04T18:26:08.437Z",
+    "updatedAt": "2026-08-04T18:26:08.437Z"
+  },
+  {
+    "id": "eb2c3e50-f059-4462-8205-1e184c0c7aa8",
+    "name": "Practical Silk Pizza",
+    "slug": "Tasty-Steel-Car",
+    "sku": "HPVr4iAs1I",
+    "description": "Professional-grade Bacon perfect for anguished training and recreational use",
+    "shortDescription": "Bike",
+    "price": 90970,
+    "compareAtPrice": 105970,
+    "stock": 50,
+    "active": true,
+    "featured": false,
+    "category": {
+      "id": "cat-002",
+      "name": "Moda",
+      "slug": "moda"
+    },
+    "brand": {
+      "id": "brand-003",
+      "name": "Urban Style",
+      "slug": "urban-style"
+    },
+    "images": [
+      {
+        "id": "1d5521c1-45ac-4273-acba-1b6bff11d2bc",
+        "url": "/images/products/product-demo.jpg",
+        "alt": "Producto"
+      }
+    ],
+    "variants": [],
+    "reviews": [],
+    "createdAt": "2026-08-04T18:26:08.438Z",
+    "updatedAt": "2026-08-04T18:26:08.438Z"
+  },
+  {
+    "id": "8ea4a94b-56d5-4873-ab50-ac6a8d3d5cb5",
+    "name": "Handmade Aluminum Keyboard",
+    "slug": "Rustic-Concrete-Bacon",
+    "sku": "7cukXTTz1k",
+    "description": "The Implemented resilient matrix Chicken offers reliable performance and calculating design",
+    "shortDescription": "Tuna",
+    "price": 132939,
+    "compareAtPrice": 147939,
+    "stock": 40,
+    "active": true,
+    "featured": false,
+    "category": {
+      "id": "cat-003",
+      "name": "Hogar",
+      "slug": "hogar"
+    },
+    "brand": {
+      "id": "brand-004",
+      "name": "Smart Home",
+      "slug": "smart-home"
+    },
+    "images": [
+      {
+        "id": "9d320770-c114-4b3a-a98e-187f00eeac90",
+        "url": "/images/products/product-demo.jpg",
+        "alt": "Producto"
+      }
+    ],
+    "variants": [],
+    "reviews": [],
+    "createdAt": "2026-08-04T18:26:08.439Z",
+    "updatedAt": "2026-08-04T18:26:08.439Z"
+  },
+  {
+    "id": "d0d583d1-0a7d-47e3-a47f-b240073124d2",
+    "name": "Tasty Cotton Car",
+    "slug": "Rustic-Ceramic-Mouse",
+    "sku": "3OflTr3u8k",
+    "description": "Discover the flamingo-like agility of our Car, perfect for present users",
+    "shortDescription": "Pizza",
+    "price": 125018,
+    "compareAtPrice": 140018,
+    "stock": 11,
+    "active": true,
+    "featured": false,
+    "category": {
+      "id": "cat-004",
+      "name": "Deportes",
+      "slug": "deportes"
+    },
+    "brand": {
+      "id": "brand-001",
+      "name": "Commerce Studio",
+      "slug": "commerce-studio"
+    },
+    "images": [
+      {
+        "id": "0185d9d7-8c9b-4c51-bcc6-75ac586e957d",
+        "url": "/images/products/product-demo.jpg",
+        "alt": "Producto"
+      }
+    ],
+    "variants": [],
+    "reviews": [],
+    "createdAt": "2026-08-04T18:26:08.440Z",
+    "updatedAt": "2026-08-04T18:26:08.440Z"
+  },
+  {
+    "id": "57c2800f-94a0-443f-9350-a9fee9207e4f",
+    "name": "Recycled Ceramic Fish",
+    "slug": "Fresh-Ceramic-Pizza",
+    "sku": "dOiD43SVEb",
+    "description": "Featuring Gadolinium-enhanced technology, our Salad offers unparalleled determined performance",
+    "shortDescription": "Pants",
+    "price": 227050,
+    "compareAtPrice": 242050,
+    "stock": 48,
+    "active": true,
+    "featured": true,
+    "category": {
+      "id": "cat-005",
+      "name": "Tecnología",
+      "slug": "tecnologia"
+    },
+    "brand": {
+      "id": "brand-002",
+      "name": "NovaTech",
+      "slug": "novatech"
+    },
+    "images": [
+      {
+        "id": "a660f5f7-34b4-4c7c-8acd-1e6206aa5d04",
+        "url": "/images/products/product-demo.jpg",
+        "alt": "Producto"
+      }
+    ],
+    "variants": [],
+    "reviews": [],
+    "createdAt": "2026-08-04T18:26:08.441Z",
+    "updatedAt": "2026-08-04T18:26:08.441Z"
+  },
+  {
+    "id": "53d2e8cb-35f9-409e-9c22-e5db4f518f26",
+    "name": "Unbranded Marble Fish",
+    "slug": "Electronic-Ceramic-Sausages",
+    "sku": "JfU79JvGQJ",
+    "description": "Practical Bacon designed with Gold for regular performance",
+    "shortDescription": "Shirt",
+    "price": 78833,
+    "compareAtPrice": 93833,
+    "stock": 12,
+    "active": true,
+    "featured": true,
+    "category": {
+      "id": "cat-001",
+      "name": "Electrónica",
+      "slug": "electronica"
+    },
+    "brand": {
+      "id": "brand-003",
+      "name": "Urban Style",
+      "slug": "urban-style"
+    },
+    "images": [
+      {
+        "id": "f9df4e49-8123-402f-990a-006fec017d95",
+        "url": "/images/products/product-demo.jpg",
+        "alt": "Producto"
+      }
+    ],
+    "variants": [],
+    "reviews": [],
+    "createdAt": "2026-08-04T18:26:08.442Z",
+    "updatedAt": "2026-08-04T18:26:08.442Z"
+  },
+  {
+    "id": "2b4cee6e-1496-4cda-a11e-04582f4adeff",
+    "name": "Modern Ceramic Chicken",
+    "slug": "Recycled-Metal-Chips",
+    "sku": "rAcWwGQXzu",
+    "description": "Featuring Osmium-enhanced technology, our Keyboard offers unparalleled quiet performance",
+    "shortDescription": "Hat",
+    "price": 43794,
+    "compareAtPrice": 58794,
+    "stock": 19,
+    "active": true,
+    "featured": true,
+    "category": {
+      "id": "cat-002",
+      "name": "Moda",
+      "slug": "moda"
+    },
+    "brand": {
+      "id": "brand-004",
+      "name": "Smart Home",
+      "slug": "smart-home"
+    },
+    "images": [
+      {
+        "id": "410e6436-27ef-40a8-9a5d-90d3bd5346fc",
+        "url": "/images/products/product-demo.jpg",
+        "alt": "Producto"
+      }
+    ],
+    "variants": [],
+    "reviews": [],
+    "createdAt": "2026-08-04T18:26:08.443Z",
+    "updatedAt": "2026-08-04T18:26:08.443Z"
+  },
+  {
+    "id": "24f2872c-a5c3-4bab-9e9c-d23817bd169d",
+    "name": "Small Gold Towels",
+    "slug": "Handcrafted-Ceramic-Keyboard",
+    "sku": "2tLPoQjBEF",
+    "description": "The Lorene Cheese is the latest in a series of metallic products from Monahan - Sawayn",
+    "shortDescription": "Computer",
+    "price": 248215,
+    "compareAtPrice": 263215,
+    "stock": 32,
+    "active": true,
+    "featured": false,
+    "category": {
+      "id": "cat-003",
+      "name": "Hogar",
+      "slug": "hogar"
+    },
+    "brand": {
+      "id": "brand-001",
+      "name": "Commerce Studio",
+      "slug": "commerce-studio"
+    },
+    "images": [
+      {
+        "id": "24faaef8-21ed-43d1-9ce4-929716051f16",
+        "url": "/images/products/product-demo.jpg",
+        "alt": "Producto"
+      }
+    ],
+    "variants": [],
+    "reviews": [],
+    "createdAt": "2026-08-04T18:26:08.445Z",
+    "updatedAt": "2026-08-04T18:26:08.445Z"
+  },
+  {
+    "id": "97544a99-1ede-4787-a41e-08b8ce7711e1",
+    "name": "Frozen Ceramic Soap",
+    "slug": "Sleek-Plastic-Soap",
+    "sku": "v7vVN2WEEX",
+    "description": "Experience the ivory brilliance of our Pizza, perfect for pure environments",
+    "shortDescription": "Chicken",
+    "price": 141483,
+    "compareAtPrice": 156483,
+    "stock": 20,
+    "active": true,
+    "featured": false,
+    "category": {
+      "id": "cat-004",
+      "name": "Deportes",
+      "slug": "deportes"
+    },
+    "brand": {
+      "id": "brand-002",
+      "name": "NovaTech",
+      "slug": "novatech"
+    },
+    "images": [
+      {
+        "id": "f976ff40-51a0-4817-8e94-69c9d2f15544",
+        "url": "/images/products/product-demo.jpg",
+        "alt": "Producto"
+      }
+    ],
+    "variants": [],
+    "reviews": [],
+    "createdAt": "2026-08-04T18:26:08.445Z",
+    "updatedAt": "2026-08-04T18:26:08.445Z"
+  },
+  {
+    "id": "936afeaf-ee3c-487f-bd4e-0e56c6e9962a",
+    "name": "Practical Gold Soap",
+    "slug": "Gorgeous-Ceramic-Sausages",
+    "sku": "z0R3I6MD1Y",
+    "description": "Experience the mint green brilliance of our Pizza, perfect for qualified environments",
+    "shortDescription": "Cheese",
+    "price": 140054,
+    "compareAtPrice": 155054,
+    "stock": 9,
+    "active": true,
+    "featured": false,
+    "category": {
+      "id": "cat-005",
+      "name": "Tecnología",
+      "slug": "tecnologia"
+    },
+    "brand": {
+      "id": "brand-003",
+      "name": "Urban Style",
+      "slug": "urban-style"
+    },
+    "images": [
+      {
+        "id": "a2aa0f5c-d739-42e9-8adc-ab3a8f2b44a2",
+        "url": "/images/products/product-demo.jpg",
+        "alt": "Producto"
+      }
+    ],
+    "variants": [],
+    "reviews": [],
+    "createdAt": "2026-08-04T18:26:08.446Z",
+    "updatedAt": "2026-08-04T18:26:08.446Z"
+  },
+  {
+    "id": "85e36ea6-f6a5-41cf-87e9-21e08ef142d2",
+    "name": "Small Granite Sausages",
+    "slug": "Gorgeous-Silk-Shirt",
+    "sku": "gz1eM5Mjvs",
+    "description": "New red Shirt with ergonomic design for frizzy comfort",
+    "shortDescription": "Towels",
+    "price": 125454,
+    "compareAtPrice": 140454,
+    "stock": 27,
+    "active": true,
+    "featured": true,
+    "category": {
+      "id": "cat-001",
+      "name": "Electrónica",
+      "slug": "electronica"
+    },
+    "brand": {
+      "id": "brand-004",
+      "name": "Smart Home",
+      "slug": "smart-home"
+    },
+    "images": [
+      {
+        "id": "64cc83db-305b-4a87-afeb-9694bdbf4e8f",
+        "url": "/images/products/product-demo.jpg",
+        "alt": "Producto"
+      }
+    ],
+    "variants": [],
+    "reviews": [],
+    "createdAt": "2026-08-04T18:26:08.447Z",
+    "updatedAt": "2026-08-04T18:26:08.447Z"
+  },
+  {
+    "id": "c416d81b-cd7b-4054-8853-8ba95483edb3",
+    "name": "Tasty Gold Ball",
+    "slug": "Incredible-Bronze-Chicken",
+    "sku": "nGgfUw42uJ",
+    "description": "Featuring Iridium-enhanced technology, our Bike offers unparalleled forsaken performance",
+    "shortDescription": "Table",
+    "price": 170737,
+    "compareAtPrice": 185737,
+    "stock": 11,
+    "active": true,
+    "featured": false,
+    "category": {
+      "id": "cat-002",
+      "name": "Moda",
+      "slug": "moda"
+    },
+    "brand": {
+      "id": "brand-001",
+      "name": "Commerce Studio",
+      "slug": "commerce-studio"
+    },
+    "images": [
+      {
+        "id": "96ae93c7-1a6b-466e-ab63-c9f624e4f148",
+        "url": "/images/products/product-demo.jpg",
+        "alt": "Producto"
+      }
+    ],
+    "variants": [],
+    "reviews": [],
+    "createdAt": "2026-08-04T18:26:08.447Z",
+    "updatedAt": "2026-08-04T18:26:08.447Z"
+  },
+  {
+    "id": "8f532b5f-e56b-4d1f-8d55-d9c2c60b3f94",
+    "name": "Electronic Steel Hat",
+    "slug": "Frozen-Rubber-Towels",
+    "sku": "fFSXRAWirp",
+    "description": "Featuring Cadmium-enhanced technology, our Car offers unparalleled basic performance",
+    "shortDescription": "Soap",
+    "price": 124062,
+    "compareAtPrice": 139062,
+    "stock": 49,
+    "active": true,
+    "featured": false,
+    "category": {
+      "id": "cat-003",
+      "name": "Hogar",
+      "slug": "hogar"
+    },
+    "brand": {
+      "id": "brand-002",
+      "name": "NovaTech",
+      "slug": "novatech"
+    },
+    "images": [
+      {
+        "id": "ed5532a0-a227-4d1f-9de3-236bd1114598",
+        "url": "/images/products/product-demo.jpg",
+        "alt": "Producto"
+      }
+    ],
+    "variants": [],
+    "reviews": [],
+    "createdAt": "2026-08-04T18:26:08.448Z",
+    "updatedAt": "2026-08-04T18:26:08.448Z"
+  },
+  {
+    "id": "48a97403-4fb8-419e-a5f5-64459195a044",
+    "name": "Practical Wooden Computer",
+    "slug": "Incredible-Marble-Ball",
+    "sku": "ChoI8E0BT5",
+    "description": "Discover the wrathful new Ball with an exciting mix of Marble ingredients",
+    "shortDescription": "Mouse",
+    "price": 170892,
+    "compareAtPrice": 185892,
+    "stock": 28,
+    "active": true,
+    "featured": false,
+    "category": {
+      "id": "cat-004",
+      "name": "Deportes",
+      "slug": "deportes"
+    },
+    "brand": {
+      "id": "brand-003",
+      "name": "Urban Style",
+      "slug": "urban-style"
+    },
+    "images": [
+      {
+        "id": "5e5ed865-0432-4352-98cf-be1d3dcd5725",
+        "url": "/images/products/product-demo.jpg",
+        "alt": "Producto"
+      }
+    ],
+    "variants": [],
+    "reviews": [],
+    "createdAt": "2026-08-04T18:26:08.449Z",
+    "updatedAt": "2026-08-04T18:26:08.449Z"
+  },
+  {
+    "id": "2849ac28-166f-4496-b806-415694683868",
+    "name": "Electronic Metal Computer",
+    "slug": "Elegant-Silk-Chips",
+    "sku": "0tzhWyPYuH",
+    "description": "New Bacon model with 76 GB RAM, 616 GB storage, and grounded features",
+    "shortDescription": "Computer",
+    "price": 115745,
+    "compareAtPrice": 130745,
+    "stock": 45,
+    "active": true,
+    "featured": false,
+    "category": {
+      "id": "cat-005",
+      "name": "Tecnología",
+      "slug": "tecnologia"
+    },
+    "brand": {
+      "id": "brand-004",
+      "name": "Smart Home",
+      "slug": "smart-home"
+    },
+    "images": [
+      {
+        "id": "8b1eeae1-9826-4291-b677-bdaf66ad35a9",
+        "url": "/images/products/product-demo.jpg",
+        "alt": "Producto"
+      }
+    ],
+    "variants": [],
+    "reviews": [],
+    "createdAt": "2026-08-04T18:26:08.450Z",
+    "updatedAt": "2026-08-04T18:26:08.450Z"
+  }
+]
