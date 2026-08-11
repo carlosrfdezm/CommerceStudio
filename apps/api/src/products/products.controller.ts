@@ -6,11 +6,12 @@ import {
   Param,
   Patch,
   Post,
+  UseGuards,
+  Query,
 } from '@nestjs/common';
 import { ProductsService } from './products.service';
 import { CreateProductDto } from './dto/create-product.dto';
 import { UpdateProductDto } from './dto/update-product.dto';
-import { UseGuards } from '@nestjs/common';
 import { Role } from '@prisma/client';
 import { Roles } from '../auth/decorators/roles.decorator';
 import { RolesGuard } from '../auth/guards/roles/roles.guard';
@@ -28,8 +29,18 @@ export class ProductsController {
   }
 
   @Get()
-  findAll() { 
-    return this.productsService.findAll();
+  findAll(
+    @Query('categoryId') categoryId?: string,
+    @Query('brandId') brandId?: string,
+    @Query('featured') featured?: string,
+    @Query('search') search?: string,
+  ) {
+    return this.productsService.findAll({
+      categoryId,
+      brandId,
+      featured: featured !== undefined ? featured === 'true' : undefined,
+      search,
+    });
   }
 
   @Get(':id')
